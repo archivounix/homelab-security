@@ -4,6 +4,14 @@ Laboratorio doméstico de seguridad: una estación Debian y un servidor de casa 
 con backups verificados y monitorización. Este repositorio documenta la arquitectura y las
 decisiones; **no incluye direcciones, credenciales ni datos de terceros**.
 
+## Qué demuestra
+
+- Que administro un host Linux de principio a fin: cifrado, red, accesos, backups y
+  monitorización.
+- Que tomo decisiones de seguridad con criterio y las documento.
+- Que separo laboratorio de cliente y no publico datos sensibles.
+- Que el diseño se puede explicar a alguien no técnico.
+
 ## Arquitectura
 
 ```
@@ -52,6 +60,18 @@ decisiones; **no incluye direcciones, credenciales ni datos de terceros**.
   del estado de endurecimiento de un host Linux.
 - [backup-verify](https://github.com/archivounix/backup-verify) — verificación de snapshots
   de restic desde systemd.
+
+## Estado
+
+Laboratorio propio en funcionamiento desde 2025; documentado en 2026. **No es un entorno de
+cliente ni un portfolio de pentest.**
+
+## Límites
+
+- No incluye direcciones, credenciales ni datos de terceros.
+- Las decisiones están pensadas para un laboratorio doméstico; en una empresa cambian el
+  alcance y los requisitos.
+- No sustituye una auditoría independiente.
 
 ## Licencia
 
